@@ -1,9 +1,9 @@
 import "./Onboarding.css";
 
-import StudentIllustration from "../assets/onborading/student_icon.svg";
-import PlayIcon from "../assets/onborading/play_icon.svg";
-import PaintIcon from "../assets/onborading/paint_icon.svg";
-import BookIcon from "../assets/onborading/book_icon.svg";
+import StudentIllustration from "../assets/onboarding/student_icon.svg";
+import PlayIcon from "../assets/onboarding/play_icon.svg";
+import PaintIcon from "../assets/onboarding/paint_icon.svg";
+import BookIcon from "../assets/onboarding/book_icon.svg";
 
 function Onboarding() {
   return (

@@ -1,6 +1,6 @@
 import "./Onboarding3.css";
 
-import Robot from "../assets/onboarding/robot.png";
+import Robot from "../assets/onboarding/robot.svg";
 
 function Onboarding3() {
   return (
