@@ -1,8 +1,9 @@
 import "./Onboarding3.css";
-
+import { useNavigate } from "react-router-dom";
 import Robot from "../assets/onboarding/robot.svg";
 
 function Onboarding3() {
+  const navigate = useNavigate();
   return (
     <main className="onboarding3">
 
@@ -62,11 +63,11 @@ function Onboarding3() {
 
       <section className="buttons">
 
-        <button className="back-btn">
+        <button className="back-btn" onClick={() => navigate("/onboarding-2")}>
           Back
         </button>
 
-        <button className="start-btn">
+        <button className="start-btn" onClick={() => navigate("/login")}>
           Get Started
         </button>
 

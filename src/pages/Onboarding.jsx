@@ -1,11 +1,12 @@
 import "./Onboarding.css";
-
+import { useNavigate } from "react-router-dom";
 import StudentIllustration from "../assets/onboarding/student_icon.svg";
 import PlayIcon from "../assets/onboarding/play_icon.svg";
 import PaintIcon from "../assets/onboarding/paint_icon.svg";
 import BookIcon from "../assets/onboarding/book_icon.svg";
 
 function Onboarding() {
+  const navigate = useNavigate();
   return (
     <main className="onboarding">
       <section className="hero">
@@ -50,9 +51,11 @@ function Onboarding() {
       </section>
 
       <section className="bottom-buttons">
-        <button className="skip-btn">Skip</button>
+        <button className="skip-btn" onClick={() => navigate("/login")}>
+          Skip
+        </button>
 
-        <button className="next-btn">
+        <button className="next-btn" onClick={() => navigate("/onboarding-2")}>
           Next →
         </button>
       </section>

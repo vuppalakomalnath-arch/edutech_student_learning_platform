@@ -1,8 +1,9 @@
 import "./Onboarding2.css";
-
+import { useNavigate } from "react-router-dom";
 import StreakCard from "../assets/onboarding/streak-card.png";
 
 function Onboarding2() {
+  const navigate = useNavigate();
   return (
     <main className="onboarding2">
 
@@ -33,11 +34,11 @@ function Onboarding2() {
       </section>
 
       <section className="buttons">
-        <button className="back-btn">
+        <button className="back-btn" onClick={() => navigate("/onboarding")}>
           Back
         </button>
 
-        <button className="next-btn">
+        <button className="next-btn" onClick={() => navigate("/onboarding-3")}>
           Next →
         </button>
       </section>
